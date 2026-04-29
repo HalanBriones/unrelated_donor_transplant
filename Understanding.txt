@@ -1,0 +1,60 @@
+*******Dataset Source*******
+Data Set Link: https://archive.ics.uci.edu/dataset/565/bone+marrow+transplant+children
+******Details of the dataset*********
+The aim was to verify the hypothesis that increased dosage of CD34+ cells / kg extends overall survival time without simultaneous occurrence of undesirable events affecting patients quality of life.
+The data set has been used in our work concerning survival rules and user-guided rule induction
+This data set it is composed of 36 columns and 187 rows
+*********Dictionary**************
+Pediatric: patient from birth to 18-21 that is receiving medical care
+Hematology Disease(Blood disorder): Disease that affect the production, function of blood components including red cells, white cells, platelets and bone marrow.
+Bone marrow: soft spongy jelly tissue found in the center of bones that act as the main production of new red blood cells, white blood cells and platelets.
+Type of blood disorders: acute lymphoblastic leukemia, acute myelogenous leukemia, chronic myelogenous leukemia, myelodysplastic syndrome
+Type of nonmalignant cases: severe aplastic anemia, Fanconi anemia, with X-linked adrenoleukodystrophy
+Hematopiec stem cell apheresis: outpatient procedure that remove, separates and collects blood forming cells from a donor
+Cytomegalovirus(CMV): CMV refers to a virus that you can have but you dont feel sick from it and If someone get a transplant they wipeout their inmune system and this virus can cause a massive , life threatening infection. 
+Allele: alleles refers to a specific gene
+Acute graft:
+chronic graft:
+CD34: 
+CD3:
+neutrophils recovery:
+host desease:
+CVMstatus(3,2,1,0)
+********Explanation Columns***********
+1.Recipientgender(Binary): [1=Male,0=Female]
+2.Stemcellsource(Binary): [Peripheral blood=1, Bone marrow=0]
+3.Donorage(Integer): Integer value of the age of donor of the Hematopiec stem cell apheresis
+4.Donorage35(Binary): [0 = age<35, 1= age>=35]
+5.IIIV(Binary): Mean if the recipient after the cell transplant shows any of the grade of malignancies(grade II, III, IV) [1=Yes, 0=No] 
+6.Gendermatch(Binary): Compatibility of the donor and recipient according gender. [1=Female to Male, 0=Other]
+7.DonorABO(Categorical): ABO blood group of the Hematopiec stem cells. [0=O, 1=A, -1=B, 2=AB]
+8.RecipientABO(Categorical): ABO blood group of the Hematopiec stem cells. [0=O, 1=A, -1=B, 2=AB]
+9.RecipientRh(Binary): Presence of Rh factor means if is there proteing present the blood type is Rh(+). [1=Rh(+), 0=Rh(-)]
+10.ABOmatch(Binary): Refers to the compatibility of the donor and the recipient of Hematopiec stem cells according to ABO blood group. [1=Matched, -1=Mismatched]
+11.CMVstatus(Categorical): Referst to a blood test to see if they have CMV antibodies [3,2,1,0]
+12.DonorCMV(Binary): Referst if the Cytomegalovirus infection in the donor Hematopiec stem cell prior transplantation is present or absent. [1=Presen,0=Absent]
+13.RecipientCMV(Binary): Refers if the if the Cytomegalovirus infection in the donor Hematopiec stem cell prior transplantation is present or absent. [1=Present,0=Absence]
+14.Disease(Categorical): Refers to the type of diseases [ALL, AML, chronic, nonmalignant, lymphoma]
+15.Riskgroup(Binary): [1=High Risk, 0=Low risk]
+16.Txpostrelapse(Binary): Refers to the second bone marrow transplantation after relapse. [0=No, 1=Yes]
+17.Diseasegroup(Binary): Refers to the type of desease. [1=malignant, 0=nonmalignant]
+18.HLAmatch(Categorical): Refers to the Compatibility of antigens of the main histocompatibility complex of the donor and the recipient of hematopoietic stem cells [0=10/10, 1=9/10,2=8/10,3=7/10]
+19.HLAmismatch(Binary): [0=HLA matched, 1=HLA Mismatched]
+20.Antigen(Categorical): Refers to the difference of antigens between the donor and the recipient. [-1=no differences, 0= 1 difference, 1,2 = two or three differences]
+21.Allele(Categorical): Refers to the difference of allele there is between the donor and the recipient. [-1=no differences, 0= one difference, 1= two differences, 2=three or four differences]
+22. HLAgrl(Categorical): Refers to the Difference type between the donor and the recipient. [0=HLA matched, 1=Single-antigen mismatch, 2= Single-allele Mismatche, 3= Single-DRB1 cell mismatch, 4= Two differences(2 alle or 2 antigen), 5=Two differences(include antigen mismatch)]
+23.Recipientage(Integer): Age of recipient of hematopoietic stem cells ar the time of transplantation.
+24.Recipientage10(Binary): [0=age<10, 1=age>=10.]
+25.Recipientageint(Categorical): [0=age [0,5], 1=age [5,10], 2=[10,20]]
+26.Relapse(Binary): Reocurrence of the disease. [0=No, 1=Yes.]
+27.aGvHDIIIIV(Binary): Development of acute graft versus host disease stage III or IV. [0=Yes, 1=No.]
+28.extcGvHD(Binary): Development of extensive chronic graft versus host disease. 0=Yes, 1=No.
+29.CD34kgx10d6(Integer): CD34+ cell dose per kg of recipient body weight.
+30.CD3dCD34(Integer): CD3 + cell to CD34+ cell ratio.
+31.CD3dkgx10d8(Integer): CD3 + cell dose per kg of recipient body weight.
+32.Rbodymass(Integer): Body mass of recipient of hematopoietic stem cells at the time of transplantation.
+33.ANCrecovery(Integer): Time to neutrophils recovery defined as neutrophils count > 0.5 x 10^9/L.
+34.PLTrecovery(Integer): Time to platelet recovery defined platelet count > 50000/mm3.
+35.time_to_aGvHD_III_IV(Integer): Time to Development of acute graft versus host disease stage III OR IV.
+36.survival_time(Integer): Time of obervation (if alive) or time to event (if dead) in days.
+37.survival_status(Integer): Survival status. 0=alive, 1=dead.
